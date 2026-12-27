@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://dhrqda0j5uryy"]
+
+[ext_resource type="Texture2D" uid="uid://yrhvtgs2ivuf" path="res://assets/Player/PLAYER-1_run.png" id="1_67h04"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_av2mw"]
+atlas = ExtResource("1_67h04")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ofrq0"]
+atlas = ExtResource("1_67h04")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxmss"]
+atlas = ExtResource("1_67h04")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_got5i"]
+atlas = ExtResource("1_67h04")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqxpl"]
+atlas = ExtResource("1_67h04")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_men2m"]
+atlas = ExtResource("1_67h04")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nb33"]
+atlas = ExtResource("1_67h04")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y42eu"]
+atlas = ExtResource("1_67h04")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2eg7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_av2mw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ofrq0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxmss")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_got5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqxpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_men2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nb33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y42eu")
+}],
+"loop": 1,
+"name": &"running",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1h5vk"]
+size = Vector2(89, 106)
+
+[node name="Frog" type="CharacterBody2D" unique_id=992153268]
+position = Vector2(1, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1972230926]
+texture_filter = 1
+position = Vector2(70, 654)
+scale = Vector2(3.515625, 3.929687)
+sprite_frames = SubResource("SpriteFrames_2eg7s")
+animation = &"running"
+
+[node name="RunCol" type="CollisionShape2D" parent="." unique_id=810381586]
+visible = false
+position = Vector2(72, 662)
+shape = SubResource("RectangleShape2D_1h5vk")
