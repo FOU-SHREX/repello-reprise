@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ccsljy7vhfmy1"]
+
+[ext_resource type="Texture2D" uid="uid://dxivd4yjsektq" path="res://assets/tileset/Environment/sliced-objects/tree-2.png" id="1_sf6ga"]
+
+[node name="Stump" type="Area2D" unique_id=37748804]
+position = Vector2(-237, 408)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1812305845]
+texture = ExtResource("1_sf6ga")

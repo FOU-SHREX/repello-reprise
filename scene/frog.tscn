@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dhrqda0j5uryy"]
 
 [ext_resource type="Texture2D" uid="uid://yrhvtgs2ivuf" path="res://assets/Player/PLAYER-1_run.png" id="1_67h04"]
+[ext_resource type="Script" uid="uid://cukjua37e8xge" path="res://scripts/frog.gd" id="1_av2mw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_av2mw"]
 atlas = ExtResource("1_67h04")
@@ -63,13 +64,15 @@ animations = [{
 }],
 "loop": 1,
 "name": &"running",
-"speed": 12.5
+"speed": 10.5
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1h5vk"]
 size = Vector2(88.5, 112)
 
 [node name="Frog" type="CharacterBody2D" unique_id=992153268]
+z_index = 1
+script = ExtResource("1_av2mw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1972230926]
 texture_filter = 1
@@ -78,8 +81,10 @@ scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_2eg7s")
 animation = &"running"
 autoplay = "running"
-frame = 7
+frame = 2
+frame_progress = 0.79768866
 
 [node name="RunCol" type="CollisionShape2D" parent="." unique_id=810381586]
+visible = false
 position = Vector2(-3.25, -7)
 shape = SubResource("RectangleShape2D_1h5vk")
