@@ -67,19 +67,19 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1h5vk"]
-size = Vector2(72, 87)
+size = Vector2(88.5, 112)
 
 [node name="Frog" type="CharacterBody2D" unique_id=992153268]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1972230926]
 texture_filter = 1
 position = Vector2(-8, -9)
-scale = Vector2(3, 3)
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_2eg7s")
 animation = &"running"
 autoplay = "running"
-frame_progress = 0.74641347
+frame = 7
 
 [node name="RunCol" type="CollisionShape2D" parent="." unique_id=810381586]
-position = Vector2(-8, -8.5)
+position = Vector2(-3.25, -7)
 shape = SubResource("RectangleShape2D_1h5vk")
