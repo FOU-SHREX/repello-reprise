@@ -3,7 +3,8 @@ extends Node
 
 const PLAYER_STR_POS := Vector2i(90, 500)
 const CAMERA_STR_POS := Vector2i(640, 360)
-
+var score : int
+const SCORE_MODIFIER : int = 10
 var speed : float
 const START_SPEED : float = 10
 const MAX_SPEED : float = 25
@@ -18,6 +19,7 @@ func _ready() -> void:
 	new_game()
 
 func new_game():
+	score = 0
 	$Frog.position = PLAYER_STR_POS
 	$Frog.velocity = Vector2i(0, 0)
 	$Camera2D.position = CAMERA_STR_POS
@@ -31,12 +33,17 @@ func camera_move(_speed):
 func _process(_delta: float) -> void:
 	speed = START_SPEED
 	$Frog.position.x += speed
-	if $Frog.position.x >= 480:
+	if $Frog.position.x >= 190:
 		camera_move(speed)
+		
+	score += int(speed)
+	score_update(score)
 	
 	var left = $Camera2D.position.x - CAMERA_STR_POS.x
 	
 	for ground in [$Ground, ground_b]:
 		if ground.position.x + GROUND_WIDTH <= left:
 			ground.position.x += GROUND_WIDTH * 2
-		
+
+func score_update(_score):
+	$HUD.get_node("ScoreLabel").text = str((_score) / SCORE_MODIFIER)

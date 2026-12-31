@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ce6hdk375r6q2"]
+
+[ext_resource type="FontFile" uid="uid://dx3wbwhhs60wm" path="res://assets/Font/BellFrogHUD.ttf" id="1_s3k51"]
+
+[node name="HUD" type="CanvasLayer" unique_id=713828297]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=545783914]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -264.0
+offset_top = 15.0
+offset_right = -24.0
+offset_bottom = 34.5
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_s3k51")
+theme_override_font_sizes/font_size = 18
+text = "00"
+horizontal_alignment = 2

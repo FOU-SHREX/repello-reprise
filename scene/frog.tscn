@@ -79,7 +79,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"jump",
-"speed": 4.0
+"speed": 2.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -140,9 +140,13 @@ texture_filter = 1
 position = Vector2(-8, -9)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_2eg7s")
-animation = &"running"
+animation = &"jump"
 autoplay = "running"
+frame_progress = 0.16919827
 
 [node name="RunCol" type="CollisionShape2D" parent="." unique_id=810381586]
 position = Vector2(-3.25, -7)
 shape = SubResource("RectangleShape2D_1h5vk")
+
+[node name="ParryCol" type="CollisionPolygon2D" parent="." unique_id=105060361]
+polygon = PackedVector2Array(19, -65, 31, -56, 34, -40, 63, 7, 63, 15, 53, 15, 50, 9, -36, -4, -3, -47, 5, -60)
