@@ -1,7 +1,37 @@
 [gd_scene format=3 uid="uid://dhrqda0j5uryy"]
 
-[ext_resource type="Texture2D" uid="uid://yrhvtgs2ivuf" path="res://assets/Player/PLAYER-1_run.png" id="1_67h04"]
+[ext_resource type="Texture2D" uid="uid://yrhvtgs2ivuf" path="res://assets/Player/Frog/PLAYER-1_run.png" id="1_67h04"]
 [ext_resource type="Script" uid="uid://cukjua37e8xge" path="res://scripts/frog.gd" id="1_av2mw"]
+[ext_resource type="Texture2D" uid="uid://dswll2wm144hy" path="res://assets/Player/Frog/Frog_Jump.png" id="2_xxmss"]
+[ext_resource type="Texture2D" uid="uid://c8x8wsdrmyttu" path="res://assets/Player/Frog/Frog_parry.png" id="3_got5i"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ix5wc"]
+atlas = ExtResource("2_xxmss")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhiaw"]
+atlas = ExtResource("2_xxmss")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rhb51"]
+atlas = ExtResource("2_xxmss")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ur2jq"]
+atlas = ExtResource("3_got5i")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5qa6"]
+atlas = ExtResource("3_got5i")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1eses"]
+atlas = ExtResource("3_got5i")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2xfh"]
+atlas = ExtResource("3_got5i")
+region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_av2mw"]
 atlas = ExtResource("1_67h04")
@@ -37,6 +67,37 @@ region = Rect2(448, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2eg7s"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ix5wc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhiaw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rhb51")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ur2jq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5qa6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1eses")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2xfh")
+}],
+"loop": 1,
+"name": &"parry",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_av2mw")
@@ -81,10 +142,7 @@ scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_2eg7s")
 animation = &"running"
 autoplay = "running"
-frame = 2
-frame_progress = 0.79768866
 
 [node name="RunCol" type="CollisionShape2D" parent="." unique_id=810381586]
-visible = false
 position = Vector2(-3.25, -7)
 shape = SubResource("RectangleShape2D_1h5vk")

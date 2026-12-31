@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://ccsljy7vhfmy1"]
 
-[ext_resource type="Texture2D" uid="uid://dxivd4yjsektq" path="res://assets/tileset/Environment/sliced-objects/tree-2.png" id="1_sf6ga"]
+[ext_resource type="Texture2D" uid="uid://d1j8q38bdrgho" path="res://assets/Obstacles/Obstacle1-Stump.png" id="1_sf6ga"]
 
 [node name="Stump" type="Area2D" unique_id=37748804]
-position = Vector2(-237, 408)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1812305845]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1107361404]
+texture_filter = 1
+scale = Vector2(4, 4)
 texture = ExtResource("1_sf6ga")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=682687385]
+polygon = PackedVector2Array(-33, 8, 23, -21, 25, 43, 52, 51, 52, 64, -52, 64, -52, 52, -43, 32, -32, 37)

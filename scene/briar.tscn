@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://uc55hpd8bvwn"]
+
+[ext_resource type="Texture2D" uid="uid://ct2p1ijtl3ior" path="res://assets/Obstacles/Obstacle-2-Briar_snare.png" id="1_70deg"]
+
+[node name="Briar" type="Area2D" unique_id=458747848]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=892104423]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_70deg")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1979571807]
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(10, 11, 10, 8.75, 11.5, 5, 3, 1, 1.25, 3.75, 0, 5.75, -2, 7.75, -4.5, 2.75, -6.25, 8, -9.75, 5, -12.75, 7, -14, 16, 13, 16, 13, 14, 10, 14, 10, 12.25)

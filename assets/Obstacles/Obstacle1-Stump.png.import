@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yrhvtgs2ivuf"
-path="res://.godot/imported/PLAYER-1_run.png-111be6af0c7ced21391e1d3c9cfdbe5e.ctex"
+uid="uid://d1j8q38bdrgho"
+path="res://.godot/imported/Obstacle1-Stump.png-edc5ded7d795aa111279941251413041.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Player/PLAYER-1_run.png"
-dest_files=["res://.godot/imported/PLAYER-1_run.png-111be6af0c7ced21391e1d3c9cfdbe5e.ctex"]
+source_file="res://assets/Obstacles/Obstacle1-Stump.png"
+dest_files=["res://.godot/imported/Obstacle1-Stump.png-edc5ded7d795aa111279941251413041.ctex"]
 
 [params]
 

@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://cuqtkgvgcidmi"]
 
+[ext_resource type="Script" uid="uid://dhxcer6iy6ft" path="res://scripts/main.gd" id="1_brvut"]
 [ext_resource type="PackedScene" uid="uid://e28g81aqh3j1" path="res://scene/bg.tscn" id="1_wp4xf"]
 [ext_resource type="PackedScene" uid="uid://cw0sk5ibgorrd" path="res://scene/ground.tscn" id="2_brvut"]
 [ext_resource type="PackedScene" uid="uid://dhrqda0j5uryy" path="res://scene/frog.tscn" id="3_0ha60"]
 
 [node name="Main" type="Node" unique_id=957727311]
+script = ExtResource("1_brvut")
 
 [node name="Bg" parent="." unique_id=1976674212 instance=ExtResource("1_wp4xf")]
 
