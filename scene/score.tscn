@@ -2,7 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://dx3wbwhhs60wm" path="res://assets/Font/BellFrogHUD.ttf" id="1_s3k51"]
 
-[node name="HUD" type="CanvasLayer" unique_id=713828297]
+[node name="Score" type="CanvasLayer" unique_id=713828297]
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=545783914]
 anchors_preset = 1

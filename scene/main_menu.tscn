@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://d31v4ac11vr5j"]
+
+[ext_resource type="FontFile" uid="uid://dx3wbwhhs60wm" path="res://assets/Font/BellFrogHUD.ttf" id="1_3er1b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1h5vk"]
+bg_color = Color(0.12654057, 0.21577287, 0.22436291, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 3
+shadow_offset = Vector2(0, 3.41)
+
+[node name="MainMenu" type="Control" unique_id=1388655523]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 9.0
+offset_right = -1.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1575141475]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -103.5
+offset_right = 128.0
+offset_bottom = 103.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1606406834]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
+theme_override_fonts/font = ExtResource("1_3er1b")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+text = "PARRY"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=596156884]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
+theme_override_fonts/font = ExtResource("1_3er1b")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+text = "SHOP"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1661400688]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
+theme_override_fonts/font = ExtResource("1_3er1b")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+text = "AREA
+"
+
+[node name="Button4" type="Button" parent="." unique_id=1658939611]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.91
+anchor_top = 0.919
+anchor_right = 0.91
+anchor_bottom = 0.919
+offset_left = -63.80005
+offset_top = -19.679993
+offset_right = 64.19995
+offset_bottom = 20.320007
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
+theme_override_fonts/font = ExtResource("1_3er1b")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+text = "EXIT
+
+"

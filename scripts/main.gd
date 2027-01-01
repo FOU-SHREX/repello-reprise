@@ -11,8 +11,10 @@ const MAX_SPEED : float = 25
 var screen_size : Vector2i
 const GROUND_WIDTH := 1296
 var ground_b
+var game_runnig : bool
 
 func _ready() -> void:
+	game_runnig = false
 	screen_size = get_window().size
 	ground_b = $Ground.duplicate()
 	add_child(ground_b)
@@ -31,19 +33,23 @@ func camera_move(_speed):
 	
 
 func _process(_delta: float) -> void:
-	speed = START_SPEED
-	$Frog.position.x += speed
-	if $Frog.position.x >= 190:
-		camera_move(speed)
+	if game_runnig:
+		speed = START_SPEED
+		$Frog.position.x += speed
+		if $Frog.position.x >= 190:
+			camera_move(speed)
+			
+		score += int(speed)
+		score_update(score)
 		
-	score += int(speed)
-	score_update(score)
-	
-	var left = $Camera2D.position.x - CAMERA_STR_POS.x
-	
-	for ground in [$Ground, ground_b]:
-		if ground.position.x + GROUND_WIDTH <= left:
-			ground.position.x += GROUND_WIDTH * 2
+		var left = $Camera2D.position.x - CAMERA_STR_POS.x
+		
+		for ground in [$Ground, ground_b]:
+			if ground.position.x + GROUND_WIDTH <= left:
+				ground.position.x += GROUND_WIDTH * 2
+	else:
+		if Input.is_action_pressed("jump"):
+			game_runnig = true
 
 func score_update(_score):
-	$HUD.get_node("ScoreLabel").text = str((_score) / SCORE_MODIFIER)
+	$Score.get_node("ScoreLabel").text = str((_score) / SCORE_MODIFIER)

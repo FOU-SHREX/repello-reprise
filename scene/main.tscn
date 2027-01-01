@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://e28g81aqh3j1" path="res://scene/bg.tscn" id="1_wp4xf"]
 [ext_resource type="PackedScene" uid="uid://cw0sk5ibgorrd" path="res://scene/ground.tscn" id="2_brvut"]
 [ext_resource type="PackedScene" uid="uid://dhrqda0j5uryy" path="res://scene/frog.tscn" id="3_0ha60"]
-[ext_resource type="PackedScene" uid="uid://ce6hdk375r6q2" path="res://scene/hud.tscn" id="5_0ha60"]
+[ext_resource type="PackedScene" uid="uid://ce6hdk375r6q2" path="res://scene/score.tscn" id="5_0ha60"]
 
 [node name="Main" type="Node" unique_id=957727311]
 script = ExtResource("1_brvut")
@@ -19,4 +19,4 @@ position = Vector2(90, 555)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=979946750]
 position = Vector2(640, 360)
 
-[node name="HUD" parent="." unique_id=713828297 instance=ExtResource("5_0ha60")]
+[node name="Score" parent="." unique_id=713828297 instance=ExtResource("5_0ha60")]
