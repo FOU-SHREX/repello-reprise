@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="repello_reprise"
-run/main_scene="uid://cuqtkgvgcidmi"
+run/main_scene="uid://d31v4ac11vr5j"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

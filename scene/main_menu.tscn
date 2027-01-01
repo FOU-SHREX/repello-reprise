@@ -13,6 +13,10 @@ corner_radius_bottom_left = 8
 shadow_size = 3
 shadow_offset = Vector2(0, 3.41)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0iwki"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fwvj"]
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1h5vk"]
 texture = ExtResource("2_hxu56")
 expand_margin_left = 15.0
@@ -35,15 +39,15 @@ grow_vertical = 2
 
 [node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=1575141475]
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -128.0
-offset_top = -103.5
+offset_top = -60.0
 offset_right = 128.0
-offset_bottom = 124.01001
+offset_bottom = 167.51001
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 16
@@ -55,6 +59,8 @@ theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
 theme_override_fonts/font = ExtResource("1_3er1b")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0iwki")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2fwvj")
 text = "PARRY"
 
 [node name="ShopBut" type="Button" parent="ButtonContainer" unique_id=596156884]
@@ -64,6 +70,8 @@ theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
 theme_override_fonts/font = ExtResource("1_3er1b")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0iwki")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2fwvj")
 text = "SHOP"
 
 [node name="AreaBut" type="Button" parent="ButtonContainer" unique_id=1661400688]
@@ -73,6 +81,8 @@ theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
 theme_override_fonts/font = ExtResource("1_3er1b")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0iwki")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2fwvj")
 text = "AREA
 "
 
@@ -114,15 +124,15 @@ anchor_left = 0.5
 anchor_top = 0.044000003
 anchor_right = 0.5
 anchor_bottom = 0.044000003
-offset_left = -355.0
+offset_left = -426.0
 offset_top = 8.319998
-offset_right = 345.0
-offset_bottom = 68.32
+offset_right = 416.0
+offset_bottom = 188.31999
 grow_horizontal = 2
 theme_override_colors/font_color = Color(1, 0.8862745, 0.59607846, 1)
 theme_override_constants/shadow_offset_y = 3
 theme_override_fonts/font = ExtResource("3_2fwvj")
-theme_override_font_sizes/font_size = 90
+theme_override_font_sizes/font_size = 95
 text = "Repello Reprise"
 horizontal_alignment = 1
 vertical_alignment = 1
