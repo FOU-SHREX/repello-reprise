@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://d31v4ac11vr5j"]
 
-[ext_resource type="FontFile" uid="uid://dx3wbwhhs60wm" path="res://assets/Font/BellFrogHUD.ttf" id="1_3er1b"]
+[ext_resource type="FontFile" uid="uid://dlpfo353bmkkj" path="res://assets/Font/BellFrogHUD.ttf" id="1_3er1b"]
+[ext_resource type="Texture2D" uid="uid://bsib2pt81yjiq" path="res://assets/ScreenShot/Screenshot 2027-01-01 204445.png" id="2_hxu56"]
+[ext_resource type="FontFile" uid="uid://12afa8ea83qa" path="res://assets/Font/Eater-Regular.ttf" id="3_2fwvj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1h5vk"]
 bg_color = Color(0.12654057, 0.21577287, 0.22436291, 1)
@@ -10,6 +12,14 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 shadow_size = 3
 shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1h5vk"]
+texture = ExtResource("2_hxu56")
+expand_margin_left = 15.0
+expand_margin_top = 11.0
+expand_margin_right = 12.0
+expand_margin_bottom = 11.0
+modulate_color = Color(0.601223, 0.601223, 0.6012228, 1)
 
 [node name="MainMenu" type="Control" unique_id=1388655523]
 layout_mode = 3
@@ -23,7 +33,7 @@ offset_bottom = 9.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1575141475]
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=1575141475]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -33,12 +43,12 @@ anchor_bottom = 0.5
 offset_left = -128.0
 offset_top = -103.5
 offset_right = 128.0
-offset_bottom = 103.5
+offset_bottom = 124.01001
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 16
 
-[node name="Button" type="Button" parent="VBoxContainer" unique_id=1606406834]
+[node name="ParryBut" type="Button" parent="ButtonContainer" unique_id=1606406834]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
@@ -47,7 +57,7 @@ theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
 text = "PARRY"
 
-[node name="Button2" type="Button" parent="VBoxContainer" unique_id=596156884]
+[node name="ShopBut" type="Button" parent="ButtonContainer" unique_id=596156884]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
@@ -56,7 +66,7 @@ theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
 text = "SHOP"
 
-[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1661400688]
+[node name="AreaBut" type="Button" parent="ButtonContainer" unique_id=1661400688]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.9999998, 0.86361223, 0.45004106, 1)
@@ -66,17 +76,17 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
 text = "AREA
 "
 
-[node name="Button4" type="Button" parent="." unique_id=1658939611]
+[node name="ExitBut" type="Button" parent="." unique_id=1658939611]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.91
-anchor_top = 0.919
-anchor_right = 0.91
-anchor_bottom = 0.919
-offset_left = -63.80005
-offset_top = -19.679993
-offset_right = 64.19995
-offset_bottom = 20.320007
+anchor_left = 0.92200005
+anchor_top = 0.929
+anchor_right = 0.92200005
+anchor_bottom = 0.929
+offset_left = -64.160034
+offset_top = -19.880005
+offset_right = 63.839966
+offset_bottom = 20.119995
 grow_horizontal = 0
 grow_vertical = 0
 size_flags_vertical = 3
@@ -87,3 +97,32 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1h5vk")
 text = "EXIT
 
 "
+
+[node name="Panel" type="Panel" parent="." unique_id=1632899253]
+z_index = -8
+layout_mode = 0
+offset_left = 1.0
+offset_top = -9.0
+offset_right = 1281.0
+offset_bottom = 711.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_1h5vk")
+
+[node name="Label" type="Label" parent="." unique_id=1713662970]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.044000003
+anchor_right = 0.5
+anchor_bottom = 0.044000003
+offset_left = -355.0
+offset_top = 8.319998
+offset_right = 345.0
+offset_bottom = 68.32
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.8862745, 0.59607846, 1)
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = ExtResource("3_2fwvj")
+theme_override_font_sizes/font_size = 90
+text = "Repello Reprise"
+horizontal_alignment = 1
+vertical_alignment = 1
